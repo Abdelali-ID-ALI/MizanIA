@@ -4,4 +4,4 @@ The lock file pins Python dependency versions. Installing the locked distributio
 
 Ollama and the model blobs are installed separately. The [Qwen3](https://ollama.com/library/qwen3:4b-instruct) and [Qwen3.5](https://ollama.com/library/qwen3.5:4b-q4_K_M) tags provide their own model terms. The verified Qwen3.5 manifest carries an Apache 2.0 license layer. The local installer downloads the Ollama archive from its upstream release and verifies its pinned digest. No model weights, third-party distributions or generated database are checked in.
 
-The project license awaits owner selection. This review candidate has no project redistribution grant yet. Third-party terms do not select a license for the repository.
+The original MizanIA code is under the [MIT License](../LICENSE). Third-party components and separately downloaded artifacts retain their own licenses and notices.

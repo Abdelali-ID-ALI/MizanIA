@@ -86,4 +86,4 @@ The benchmark uses a small synthetic lot and a fixed execution order. The strict
 
 ## License
 
-The project's redistribution license is pending owner approval. Third-party dependencies and model artifacts retain their own terms. [Third-party components](docs/THIRD_PARTY.md)
+MizanIA is released under the [MIT License](LICENSE). Third-party dependencies and model artifacts retain their own terms. [Third-party components](docs/THIRD_PARTY.md)
