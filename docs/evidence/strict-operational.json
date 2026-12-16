@@ -1,0 +1,123 @@
+{
+  "state": {
+    "status": "insufficient",
+    "abstention": "Complementary investigation produced no new evidence",
+    "contradictions": [
+      {
+        "claim": {
+          "2197": [
+            "quota",
+            "quota",
+            "tariff",
+            "unit"
+          ]
+        },
+        "supported": {
+          "2197": [
+            "duplicate"
+          ]
+        },
+        "proof": "f7550754b23ed6e39285d858"
+      }
+    ],
+    "factual_findings": {
+      "2197": {
+        "families": [
+          "duplicate"
+        ],
+        "proof": "f7550754b23ed6e39285d858"
+      }
+    },
+    "diagnosis": null,
+    "trace_id": "tr-e5c0311ab7a6c1bc87999dbf4f45558a",
+    "llm_calls": 6,
+    "mcp_calls": 4,
+    "measurements": [
+      {
+        "load_duration": 7377561532,
+        "prompt_eval_count": 54,
+        "eval_count": 12,
+        "eval_duration": 2679800000,
+        "done_reason": "stop",
+        "seconds": 16.373,
+        "task": "Selection",
+        "output_limit": 48
+      },
+      {
+        "load_duration": 2272341,
+        "prompt_eval_count": 242,
+        "eval_count": 18,
+        "eval_duration": 4145779000,
+        "done_reason": "stop",
+        "seconds": 29.798,
+        "task": "tool_selection",
+        "output_limit": 48
+      },
+      {
+        "load_duration": 1622765,
+        "prompt_eval_count": 162,
+        "eval_count": 16,
+        "eval_duration": 4737495000,
+        "done_reason": "stop",
+        "seconds": 16.797,
+        "task": "tool_selection",
+        "output_limit": 48
+      },
+      {
+        "load_duration": 1871400,
+        "prompt_eval_count": 250,
+        "eval_count": 59,
+        "eval_duration": 15258603000,
+        "done_reason": "stop",
+        "seconds": 43.497,
+        "task": "OperationalDiagnosis",
+        "output_limit": 96
+      },
+      {
+        "load_duration": 1776884,
+        "prompt_eval_count": 54,
+        "eval_count": 14,
+        "eval_duration": 3118829000,
+        "done_reason": "stop",
+        "seconds": 8.882,
+        "task": "Selection",
+        "output_limit": 48
+      },
+      {
+        "load_duration": 2004737,
+        "prompt_eval_count": 218,
+        "eval_count": 16,
+        "eval_duration": 3662963000,
+        "done_reason": "stop",
+        "seconds": 17.363,
+        "task": "tool_selection",
+        "output_limit": 48
+      }
+    ],
+    "trace_tokens": {
+      "input_tokens": 980,
+      "output_tokens": 135,
+      "total_tokens": 1115
+    }
+  },
+  "hardware": {
+    "sample_count": 587,
+    "min_available_bytes": 6243291136,
+    "max_swap_bytes": 1920036864,
+    "max_psi_full_avg10": 1.81,
+    "elapsed_sampled_seconds": 146.77,
+    "shutdown": {
+      "phase": "shutdown",
+      "case": "real",
+      "result": 0,
+      "residual_pids": [],
+      "loopback_open": false
+    }
+  },
+  "operational_tables_equal_to_source": {
+    "raw_usage": true,
+    "mediated": true,
+    "rated": true,
+    "billing": true
+  }
+}

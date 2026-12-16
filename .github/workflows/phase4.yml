@@ -1,0 +1,21 @@
+name: MizanIA local validation
+on:
+  push:
+    paths: ["mizania/**", "scripts/**", "tests/**", "gate0/**", "configs/**", "uv.lock", "pyproject.toml", "compose.phase4.yaml", "Dockerfile.phase4*", ".github/workflows/phase4.yml"]
+  pull_request:
+    paths: ["mizania/**", "scripts/**", "tests/**", "gate0/**", "configs/**", "uv.lock", "pyproject.toml", "compose.phase4.yaml", "Dockerfile.phase4*", ".github/workflows/phase4.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.9.18"
+      - run: uv sync --locked --python 3.11
+      - run: uv run --no-sync pytest -q tests/test_transactions.py tests/phase1 tests/phase3 tests/phase4 -m "not integration and not ollama and not docker"
+      - run: uv run --no-sync pytest -q tests/phase4 -m "integration and not ollama and not docker"
+      - run: docker compose -f compose.phase4.yaml config --quiet

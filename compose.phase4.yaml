@@ -1,0 +1,41 @@
+name: mizania-phase4
+x-app: &app
+  image: mizania-phase4:local
+  build:
+    context: .
+    dockerfile: Dockerfile.phase4
+  network_mode: host
+  user: "${MIZAN_UID:-1000}:${MIZAN_GID:-1000}"
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  environment:
+    HOME: /tmp
+    MIZAN_APP_DATA: /data
+    MIZAN_API_URL: http://127.0.0.1:18762
+services:
+  api:
+    <<: *app
+    command: ["uvicorn","mizania.app.api:app","--host","127.0.0.1","--port","18762"]
+    volumes:
+      - type: bind
+        source: ${MIZAN_RUNTIME:-./.runtime/phase4}
+        target: /data
+        bind:
+          create_host_path: false
+          selinux: z
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:18762/health',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+  ui:
+    <<: *app
+    command: ["python","-m","streamlit","run","mizania/app/ui.py","--server.address=127.0.0.1","--server.port=18763","--server.headless=true"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:18763/_stcore/health',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12

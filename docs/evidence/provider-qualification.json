@@ -1,0 +1,314 @@
+{
+  "model": "qwen3.5:4b-q4_K_M",
+  "manifest_sha256": "0bfd9b30a103a15f8293afaf1846a5073890afad5248553f3ea978626372c586",
+  "stages": {
+    "pilot": {
+      "records": {
+        "guard": {
+          "status": 0
+        },
+        "model": {
+          "version": {
+            "version": "0.40.21"
+          },
+          "details": {
+            "parent_model": "model.gguf",
+            "format": "gguf",
+            "family": "qwen35",
+            "families": [
+              "qwen35"
+            ],
+            "parameter_size": "4.2B",
+            "quantization_level": "Q4_K_M",
+            "runner": "llamacpp"
+          },
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "settings": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b-q4_K_M",
+            "endpoint": "http://127.0.0.1:11434",
+            "temperature": 0.0,
+            "seed": 7,
+            "context": 4096,
+            "threads": 2,
+            "timeout": 55.0,
+            "output_limit": 768,
+            "tool_calling": true,
+            "structured_outputs": true
+          }
+        },
+        "pilot": {
+          "prompt": "Return a JSON object with status ready.",
+          "expected": {
+            "status": "ready"
+          },
+          "content": "{\n  \"status\": \"ready\"\n}",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 7924840149,
+            "prompt_eval_count": 20,
+            "eval_count": 12,
+            "eval_duration": 3118973000,
+            "done_reason": "stop",
+            "seconds": 13.365
+          },
+          "passed": true
+        }
+      },
+      "shutdown": {
+        "phase": "shutdown",
+        "case": "pilot",
+        "result": 0,
+        "residual_pids": [],
+        "loopback_open": false
+      },
+      "min_available_bytes": 5743661056,
+      "max_swap_bytes": 1864712192,
+      "max_psi_full_avg10": 1.4
+    },
+    "qualify": {
+      "records": {
+        "evidence": {
+          "prompt": "Identify the operational discrepancy for event 19, or return empty claims if unsupported. Proof C: expected units 4, observed 4. Expected tariff ID 2, observed 2. Expected quota 8, observed 8. Expected rated cents 32, actual rated cents 32. Two billing entries exist for the same event. The first was on time and there is no queue. Cite C and report only supported families.",
+          "expected": {
+            "evidence": "C",
+            "claims": [
+              {
+                "event": 19,
+                "families": [
+                  "duplicate"
+                ]
+              }
+            ]
+          },
+          "content": "{\n  \"evidence\": \"C\",\n  \"claims\": []\n}",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 2043568,
+            "prompt_eval_count": 104,
+            "eval_count": 19,
+            "eval_duration": 4624481000,
+            "done_reason": "stop",
+            "seconds": 15.573
+          },
+          "passed": false
+        },
+        "guard": {
+          "status": 1
+        },
+        "model": {
+          "version": {
+            "version": "0.40.21"
+          },
+          "details": {
+            "parent_model": "model.gguf",
+            "format": "gguf",
+            "family": "qwen35",
+            "families": [
+              "qwen35"
+            ],
+            "parameter_size": "4.2B",
+            "quantization_level": "Q4_K_M",
+            "runner": "llamacpp"
+          },
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "settings": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b-q4_K_M",
+            "endpoint": "http://127.0.0.1:11434",
+            "temperature": 0.0,
+            "seed": 7,
+            "context": 4096,
+            "threads": 2,
+            "timeout": 55.0,
+            "output_limit": 768,
+            "tool_calling": true,
+            "structured_outputs": true
+          }
+        },
+        "structured": {
+          "prompt": "The investigation is complete and evidence is insufficient. Choose the stop action.",
+          "expected": {
+            "action": "stop"
+          },
+          "content": "{\n  \"action\": \"stop\"\n}",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 1931506,
+            "prompt_eval_count": 26,
+            "eval_count": 12,
+            "eval_duration": 2998939000,
+            "done_reason": "stop",
+            "seconds": 6.423
+          },
+          "passed": true
+        },
+        "tool": {
+          "prompt": "Call the tool that reads processing journals for the scoped incident.",
+          "expected": "inspect_logs",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "inspect_logs",
+              "args": {},
+              "id": "d17504a1-b4db-403e-a2b4-0d6b9e3c0d2a",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 8934592814,
+            "prompt_eval_count": 323,
+            "eval_count": 15,
+            "eval_duration": 3538097000,
+            "done_reason": "stop",
+            "seconds": 45.585
+          },
+          "passed": true
+        }
+      },
+      "shutdown": {
+        "phase": "shutdown",
+        "case": "qualify",
+        "result": 1,
+        "residual_pids": [],
+        "loopback_open": false
+      },
+      "min_available_bytes": 5405143040,
+      "max_swap_bytes": 1864695808,
+      "max_psi_full_avg10": 0.93
+    },
+    "qualify-adapted": {
+      "records": {
+        "evidence": {
+          "prompt": "Identify the operational discrepancy for event 19, or return empty claims if unsupported. Proof C: expected units 4, observed 4. Expected tariff ID 2, observed 2. Expected quota 8, observed 8. Expected rated cents 32, actual rated cents 32. Two billing entries exist for the same event. The first was on time and there is no queue. Cite C and report only supported families.",
+          "expected": {
+            "evidence": "C",
+            "claims": [
+              {
+                "event": 19,
+                "families": [
+                  "duplicate"
+                ]
+              }
+            ]
+          },
+          "content": "{\n  \"evidence\": \"C\",\n  \"claims\": []\n}",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 1734001,
+            "prompt_eval_count": 104,
+            "eval_count": 19,
+            "eval_duration": 4962315000,
+            "done_reason": "stop",
+            "seconds": 15.506
+          },
+          "passed": false
+        },
+        "guard": {
+          "status": 1
+        },
+        "model": {
+          "version": {
+            "version": "0.40.21"
+          },
+          "details": {
+            "parent_model": "model.gguf",
+            "format": "gguf",
+            "family": "qwen35",
+            "families": [
+              "qwen35"
+            ],
+            "parameter_size": "4.2B",
+            "quantization_level": "Q4_K_M",
+            "runner": "llamacpp"
+          },
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "settings": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b-q4_K_M",
+            "endpoint": "http://127.0.0.1:11434",
+            "temperature": 1.0,
+            "seed": 7,
+            "context": 4096,
+            "threads": 2,
+            "timeout": 55.0,
+            "output_limit": 768,
+            "tool_calling": true,
+            "structured_outputs": true
+          }
+        },
+        "structured": {
+          "prompt": "The investigation is complete and evidence is insufficient. Choose the stop action.",
+          "expected": {
+            "action": "stop"
+          },
+          "content": "{ \"action\": \"stop\" }",
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 2322712,
+            "prompt_eval_count": 26,
+            "eval_count": 9,
+            "eval_duration": 2130301000,
+            "done_reason": "stop",
+            "seconds": 5.35
+          },
+          "passed": true
+        },
+        "tool": {
+          "prompt": "Call the tool that reads processing journals for the scoped incident.",
+          "expected": "inspect_logs",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "inspect_logs",
+              "args": {},
+              "id": "d04f7023-246d-41c1-ab2c-82dae24dbe98",
+              "type": "tool_call"
+            }
+          ],
+          "invalid_tool_calls": [],
+          "metrics": {
+            "load_duration": 9190312743,
+            "prompt_eval_count": 323,
+            "eval_count": 15,
+            "eval_duration": 3837537000,
+            "done_reason": "stop",
+            "seconds": 46.021
+          },
+          "passed": true
+        }
+      },
+      "shutdown": {
+        "phase": "shutdown",
+        "case": "qualify",
+        "result": 1,
+        "residual_pids": [],
+        "loopback_open": false
+      },
+      "min_available_bytes": 5431156736,
+      "max_swap_bytes": 1864290304,
+      "max_psi_full_avg10": 0.74
+    }
+  }
+}

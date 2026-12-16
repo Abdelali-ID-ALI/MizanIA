@@ -1,0 +1,13 @@
+*
+!pyproject.toml
+!uv.lock
+!gate0/
+!gate0/*.py
+!mizania/
+!mizania/**/*.py
+!mizania/schema.sql
+!docs/
+!docs/evidence/
+!docs/evidence/phase1-benchmark.json
+!docs/evidence/phase2-1-live.json
+!docs/evidence/phase3-*.json

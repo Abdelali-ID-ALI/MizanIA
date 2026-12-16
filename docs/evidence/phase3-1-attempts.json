@@ -1,0 +1,483 @@
+{
+  "attempts": [
+    {
+      "case": "case-02",
+      "hardware": {
+        "samples": 433,
+        "min_available_bytes": 6068195328,
+        "max_swap_bytes": 1842200576,
+        "start_swap_bytes": 1715933184,
+        "max_psi_some_avg10": 3.21,
+        "max_psi_full_avg10": 3.21,
+        "shutdown": {
+          "phase": "shutdown",
+          "case": "case-02",
+          "result": 0,
+          "residual_pids": [],
+          "loopback_open": false
+        }
+      },
+      "result": {
+        "start": {
+          "status": "insufficient",
+          "diagnosis": null,
+          "abstention": "Complementary investigation produced no new evidence",
+          "hypothesis": {
+            "evidence": "C",
+            "claims": [
+              {
+                "event": 1427,
+                "families": [
+                  "unit",
+                  "tariff",
+                  "quota"
+                ]
+              }
+            ]
+          },
+          "contradictions": [
+            {
+              "claim": {
+                "1427": [
+                  "quota",
+                  "tariff",
+                  "unit"
+                ]
+              },
+              "supported": {
+                "1427": [
+                  "duplicate"
+                ]
+              },
+              "proof": "82df8c630d1cf32cc322da6a"
+            }
+          ],
+          "factual_findings": {
+            "1427": {
+              "families": [
+                "duplicate"
+              ],
+              "proof": "82df8c630d1cf32cc322da6a"
+            }
+          },
+          "llm_calls": 5,
+          "mcp_calls": 4,
+          "trace_id": "tr-c94e07de2c639b55bec086ec7bd27411",
+          "trace_tokens": {
+            "input_tokens": 786,
+            "output_tokens": 112,
+            "total_tokens": 898
+          },
+          "measurements": [
+            {
+              "load_duration": 7645894299,
+              "prompt_eval_count": 65,
+              "eval_count": 13,
+              "eval_duration": 2727020000,
+              "done_reason": "stop",
+              "seconds": 17.214,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2042501,
+              "prompt_eval_count": 214,
+              "eval_count": 16,
+              "eval_duration": 3433527000,
+              "done_reason": "stop",
+              "seconds": 25.305,
+              "task": "tool_selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2305371,
+              "prompt_eval_count": 235,
+              "eval_count": 53,
+              "eval_duration": 13468023000,
+              "done_reason": "stop",
+              "seconds": 36.81,
+              "task": "OperationalDiagnosis",
+              "output_limit": 96
+            },
+            {
+              "load_duration": 3943196,
+              "prompt_eval_count": 54,
+              "eval_count": 14,
+              "eval_duration": 3215147000,
+              "done_reason": "stop",
+              "seconds": 8.948,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2103486,
+              "prompt_eval_count": 218,
+              "eval_count": 16,
+              "eval_duration": 3944562000,
+              "done_reason": "stop",
+              "seconds": 6.466,
+              "task": "tool_selection",
+              "output_limit": 48
+            }
+          ],
+          "spans": [
+            "Telecom investigation",
+            "LangGraph",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Telecom MCP stdio",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Telecom MCP stdio",
+            "router"
+          ]
+        }
+      }
+    },
+    {
+      "case": "case-07",
+      "hardware": {
+        "samples": 111,
+        "min_available_bytes": 6017425408,
+        "max_swap_bytes": 1867395072,
+        "start_swap_bytes": 1838522368,
+        "max_psi_some_avg10": 1.59,
+        "max_psi_full_avg10": 1.59,
+        "shutdown": {
+          "phase": "shutdown",
+          "case": "case-07",
+          "result": 0,
+          "residual_pids": [],
+          "loopback_open": false
+        }
+      },
+      "result": {
+        "start": {
+          "status": "insufficient",
+          "diagnosis": null,
+          "abstention": "Supervisor stopped the investigation",
+          "hypothesis": null,
+          "contradictions": [],
+          "factual_findings": null,
+          "llm_calls": 1,
+          "mcp_calls": 0,
+          "trace_id": "tr-2c0d6a61b8e1ac699396be440433ce05",
+          "trace_tokens": {
+            "input_tokens": 69,
+            "output_tokens": 16,
+            "total_tokens": 85
+          },
+          "measurements": [
+            {
+              "load_duration": 7132631067,
+              "prompt_eval_count": 69,
+              "eval_count": 16,
+              "eval_duration": 3866547000,
+              "done_reason": "stop",
+              "seconds": 19.87,
+              "task": "Selection",
+              "output_limit": 48
+            }
+          ],
+          "spans": [
+            "Telecom investigation",
+            "LangGraph",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router"
+          ]
+        }
+      }
+    },
+    {
+      "case": "case-10",
+      "hardware": {
+        "samples": 279,
+        "min_available_bytes": 6080692224,
+        "max_swap_bytes": 1891667968,
+        "start_swap_bytes": 1867026432,
+        "max_psi_some_avg10": 0.77,
+        "max_psi_full_avg10": 0.77,
+        "shutdown": {
+          "phase": "shutdown",
+          "case": "case-10",
+          "result": 0,
+          "residual_pids": [],
+          "loopback_open": false
+        }
+      },
+      "result": {
+        "start": {
+          "status": "insufficient",
+          "diagnosis": null,
+          "abstention": "Complementary investigation produced no new evidence",
+          "hypothesis": null,
+          "contradictions": [],
+          "factual_findings": {
+            "982": {
+              "families": [],
+              "proof": "853de56c9dd9467345eb4a05"
+            }
+          },
+          "llm_calls": 4,
+          "mcp_calls": 4,
+          "trace_id": "tr-63a4986d1faf2b7afd10adeea1253f43",
+          "trace_tokens": {
+            "input_tokens": 549,
+            "output_tokens": 59,
+            "total_tokens": 608
+          },
+          "measurements": [
+            {
+              "load_duration": 6889667879,
+              "prompt_eval_count": 63,
+              "eval_count": 17,
+              "eval_duration": 3816669000,
+              "done_reason": "stop",
+              "seconds": 17.536,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2370896,
+              "prompt_eval_count": 212,
+              "eval_count": 16,
+              "eval_duration": 3568655000,
+              "done_reason": "stop",
+              "seconds": 24.171,
+              "task": "tool_selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 4693473,
+              "prompt_eval_count": 55,
+              "eval_count": 10,
+              "eval_duration": 2517422000,
+              "done_reason": "stop",
+              "seconds": 7.98,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2236221,
+              "prompt_eval_count": 219,
+              "eval_count": 16,
+              "eval_duration": 3643271000,
+              "done_reason": "stop",
+              "seconds": 6.397,
+              "task": "tool_selection",
+              "output_limit": 48
+            }
+          ],
+          "spans": [
+            "Telecom investigation",
+            "LangGraph",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Telecom MCP stdio",
+            "router",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Telecom MCP stdio",
+            "router"
+          ]
+        }
+      }
+    },
+    {
+      "case": "case-02",
+      "hardware": {
+        "samples": 558,
+        "min_available_bytes": 5746077696,
+        "max_swap_bytes": 1881894912,
+        "start_swap_bytes": 1880281088,
+        "max_psi_some_avg10": 0.18,
+        "max_psi_full_avg10": 0.18,
+        "shutdown": {
+          "phase": "shutdown",
+          "case": "case-02",
+          "result": 0,
+          "residual_pids": [],
+          "loopback_open": false
+        }
+      },
+      "result": {
+        "start": {
+          "status": "insufficient",
+          "diagnosis": null,
+          "abstention": "Complementary investigation produced no new evidence",
+          "hypothesis": {
+            "evidence": "C",
+            "claims": [
+              {
+                "event": 1427,
+                "families": [
+                  "unit",
+                  "tariff",
+                  "quota",
+                  "quota"
+                ]
+              }
+            ]
+          },
+          "contradictions": [
+            {
+              "claim": {
+                "1427": [
+                  "quota",
+                  "quota",
+                  "tariff",
+                  "unit"
+                ]
+              },
+              "supported": {
+                "1427": [
+                  "duplicate"
+                ]
+              },
+              "proof": "82df8c630d1cf32cc322da6a"
+            }
+          ],
+          "factual_findings": {
+            "1427": {
+              "families": [
+                "duplicate"
+              ],
+              "proof": "82df8c630d1cf32cc322da6a"
+            }
+          },
+          "llm_calls": 6,
+          "mcp_calls": 4,
+          "trace_id": "tr-ae8b7a60000cb925b009d2e9f681bdd8",
+          "trace_tokens": {
+            "input_tokens": 966,
+            "output_tokens": 136,
+            "total_tokens": 1102
+          },
+          "measurements": [
+            {
+              "load_duration": 6139150712,
+              "prompt_eval_count": 54,
+              "eval_count": 12,
+              "eval_duration": 2301022000,
+              "done_reason": "stop",
+              "seconds": 14.039,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 2479080,
+              "prompt_eval_count": 242,
+              "eval_count": 18,
+              "eval_duration": 4121923000,
+              "done_reason": "stop",
+              "seconds": 27.934,
+              "task": "tool_selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 1472197,
+              "prompt_eval_count": 162,
+              "eval_count": 16,
+              "eval_duration": 3217864000,
+              "done_reason": "stop",
+              "seconds": 14.834,
+              "task": "tool_selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 1956173,
+              "prompt_eval_count": 236,
+              "eval_count": 60,
+              "eval_duration": 16979197000,
+              "done_reason": "stop",
+              "seconds": 44.169,
+              "task": "OperationalDiagnosis",
+              "output_limit": 96
+            },
+            {
+              "load_duration": 2274294,
+              "prompt_eval_count": 54,
+              "eval_count": 14,
+              "eval_duration": 3384784000,
+              "done_reason": "stop",
+              "seconds": 9.298,
+              "task": "Selection",
+              "output_limit": 48
+            },
+            {
+              "load_duration": 1961222,
+              "prompt_eval_count": 218,
+              "eval_count": 16,
+              "eval_duration": 3591365000,
+              "done_reason": "stop",
+              "seconds": 15.676,
+              "task": "tool_selection",
+              "output_limit": 48
+            }
+          ],
+          "spans": [
+            "Telecom investigation",
+            "LangGraph",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "reconcile",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "router",
+            "supervisor",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "supervisor",
+            "Investigation model decision",
+            "ChatOllama",
+            "router",
+            "cause",
+            "Investigation model decision",
+            "ChatOllama",
+            "Telecom MCP stdio",
+            "Telecom MCP stdio",
+            "router"
+          ]
+        }
+      }
+    }
+  ]
+}

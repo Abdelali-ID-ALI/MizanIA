@@ -1,0 +1,22 @@
+.venv/
+.runtime/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.log
+*.gguf
+mlruns/
+mlartifacts/
+dist/
+*.egg-info/
+
+# Internal agent and release-audit tooling
+.agents/
+.codex/
+.aws/

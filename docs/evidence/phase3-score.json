@@ -1,0 +1,1888 @@
+{
+  "common": [
+    "case-01",
+    "case-02",
+    "case-03",
+    "case-04",
+    "case-05",
+    "case-06",
+    "case-07",
+    "case-08",
+    "case-09",
+    "case-10",
+    "case-11",
+    "case-12"
+  ],
+  "cases": {
+    "case-01": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 64,
+          "output_tokens": 31,
+          "total_tokens": 95
+        },
+        "seconds": 21.465101335998042,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-243cd9f1bc27d3603d1eba6e677b5be3",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 907,
+          "output_tokens": 119,
+          "total_tokens": 1026
+        },
+        "seconds": 102.22863853399758,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-e302fbd14efe398925432ee5e118101b",
+        "resume_trace_id": "tr-e259aedb6ca6c162879871a3003b149d"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 904,
+          "output_tokens": 119,
+          "total_tokens": 1023
+        },
+        "seconds": 37.5145272709924,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-688763d084dc6b8d90a351e75df0c3d7",
+        "resume_trace_id": "tr-ad29a37bb19310c443f61df9cbf1f76a"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.902883239003131,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-de7b820a17346b6e010d0d10a3240213",
+        "resume_trace_id": "tr-a8468ada350d0e1a0777bb5d1a59ae21"
+      }
+    },
+    "case-02": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 64,
+          "output_tokens": 31,
+          "total_tokens": 95
+        },
+        "seconds": 20.544498461997136,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-8790accc900bedfc479e80653cb6a4d1",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 895,
+          "output_tokens": 121,
+          "total_tokens": 1016
+        },
+        "seconds": 102.78091804399446,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-5a29a35f467acf892352407bd9c74c87",
+        "resume_trace_id": "tr-b956cee0f8b8395257bda2f835fb6213"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 892,
+          "output_tokens": 121,
+          "total_tokens": 1013
+        },
+        "seconds": 36.07836949499324,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-1beba88bd95592fe09fb73753133c275",
+        "resume_trace_id": "tr-fb39b1ca403b144617141119543d19f0"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 5.817631440993864,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-ebdbea99082ac9d807084051b1692b9f",
+        "resume_trace_id": "tr-ebb926d1480ff6ec1f8570d24c737943"
+      }
+    },
+    "case-03": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 65,
+          "output_tokens": 33,
+          "total_tokens": 98
+        },
+        "seconds": 21.740326017999905,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-c6870ddc4e89d660b9291b67a0aeb2c5",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 914,
+          "output_tokens": 122,
+          "total_tokens": 1036
+        },
+        "seconds": 103.72789771600219,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-3d5b97f316df5fa7390435251f66c4db",
+        "resume_trace_id": "tr-02d1fcf4fc437bb745724f9a782106d4"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 911,
+          "output_tokens": 122,
+          "total_tokens": 1033
+        },
+        "seconds": 36.03747716500948,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-edeaf75455ed95c645a79587dd3e2ec0",
+        "resume_trace_id": "tr-860e7de93fd01039a401b76ea65f26f3"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.915466374004609,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-363801a0518e70313f4ef01a1da54255",
+        "resume_trace_id": "tr-81725eb2baf34c5bb395733310f5fcc3"
+      }
+    },
+    "case-04": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 64,
+          "output_tokens": 31,
+          "total_tokens": 95
+        },
+        "seconds": 20.651838587000384,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-0d271b9e223f19f03b0b8ea8d15d730d",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 894,
+          "output_tokens": 121,
+          "total_tokens": 1015
+        },
+        "seconds": 99.33149287899141,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-24d0518dc6be1fb4558586bc1ad8cab6",
+        "resume_trace_id": "tr-fcd5cc955e12d869611d8ae2078e13f6"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 891,
+          "output_tokens": 114,
+          "total_tokens": 1005
+        },
+        "seconds": 33.65783808499691,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-123c42bc1ec125acab934fb28f70210d",
+        "resume_trace_id": "tr-88ed605503ecef9c09fc3c73c0b5d3f7"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.912791292998008,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-872d7cb4e505f2986972f3b55305b6f1",
+        "resume_trace_id": "tr-8b948bca89b793500f9d4e4b863feb3e"
+      }
+    },
+    "case-05": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 64,
+          "output_tokens": 31,
+          "total_tokens": 95
+        },
+        "seconds": 20.4556077770103,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-8f1674a61e27acd37a5300c7849e3e4f",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 903,
+          "output_tokens": 119,
+          "total_tokens": 1022
+        },
+        "seconds": 101.94308272798662,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-b0595d834d9fb58b77a3db7fadfbd229",
+        "resume_trace_id": "tr-333b5c97a9a46b36dc3979e99689695c"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 900,
+          "output_tokens": 119,
+          "total_tokens": 1019
+        },
+        "seconds": 36.38189995101129,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-70beb084e58e3118228fd5439ea01940",
+        "resume_trace_id": "tr-bd731fc690f4f3229ef3378d13e48be6"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 5.05357398900378,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-b4e5bc49b7430d932c346c65ec07980f",
+        "resume_trace_id": "tr-6c9c8da090b5830ce8240ae190e226fc"
+      }
+    },
+    "case-06": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 63,
+          "output_tokens": 31,
+          "total_tokens": 94
+        },
+        "seconds": 20.48244683899975,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-52bcb8be3a5dd3bbb89c3f3a9d6295bd",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 5,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 650,
+          "output_tokens": 99,
+          "total_tokens": 749
+        },
+        "seconds": 84.5527650469885,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-ec8d257e481d4f5febd2308a46ce2686",
+        "resume_trace_id": "tr-5858546a6a56f1f1d890702e1af4b952"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 4,
+        "tokens": {
+          "input_tokens": 889,
+          "output_tokens": 119,
+          "total_tokens": 1008
+        },
+        "seconds": 58.58958472899394,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-4f6d3e5c0bc873423abf2a720733965d",
+        "resume_trace_id": "tr-4e69f777607af91a5b70399f556a5d5f"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.992886799998814,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-d02948bb4db1705c5094f30c4b64dc1c",
+        "resume_trace_id": "tr-b345193d3f2de3a38b976929164e9b64"
+      }
+    },
+    "case-07": {
+      "llm_only": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 74,
+          "output_tokens": 33,
+          "total_tokens": 107
+        },
+        "seconds": 22.401850066002226,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-90c90997e493b2ccc1122d064739b3d6",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 945,
+          "output_tokens": 123,
+          "total_tokens": 1068
+        },
+        "seconds": 104.17614829499507,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-f1b02d56577c2ebaaeb03ee195bb07c4",
+        "resume_trace_id": "tr-d3740e606f4455a6f03c52d360248e6a"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 942,
+          "output_tokens": 119,
+          "total_tokens": 1061
+        },
+        "seconds": 36.714034371994785,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-4b0b12dcf7d57faea43b26608c56bf33",
+        "resume_trace_id": "tr-f7884f2af01b2ba3602337fce3fe8781"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.93184642700362,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-4220b321b3b91ee41e847cee386a0274",
+        "resume_trace_id": "tr-c678210a3430b97c1134372c9311cdd8"
+      }
+    },
+    "case-08": {
+      "llm_only": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": null,
+        "unjustified_abstention": true,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 73,
+          "output_tokens": 31,
+          "total_tokens": 104
+        },
+        "seconds": 21.381803996002418,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-dd145039a4e9bf3e923aecd7dc49d16e",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 946,
+          "output_tokens": 125,
+          "total_tokens": 1071
+        },
+        "seconds": 105.22823821900238,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-f5762099cf089809c1f1b7142dea9c21",
+        "resume_trace_id": "tr-df800862c1a1da0364e961dafd6c9f59"
+      },
+      "multi": {
+        "hypothesis_correct": false,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_assisted",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 6,
+        "mcp_calls": 3,
+        "tokens": {
+          "input_tokens": 943,
+          "output_tokens": 118,
+          "total_tokens": 1061
+        },
+        "seconds": 34.75325406600314,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-f62a5c35b53fcf8906e5459a07015fad",
+        "resume_trace_id": "tr-374673ff0a484f72c4f83febcd8f248d"
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": true,
+        "deep_cause_correct": null,
+        "impact_exact": true,
+        "proof_valid": true,
+        "proposal_valid": true,
+        "applied": true,
+        "resolution_mode": "deterministic_only",
+        "justified_abstention": null,
+        "unjustified_abstention": false,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": true,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 5.120551289001014,
+        "errors": [],
+        "status": "pending",
+        "trace_id": "tr-cf712c51f26a090a55afa3cbaf840ce1",
+        "resume_trace_id": "tr-9196c04725b800bea7ee0b3dfeb8de01"
+      }
+    },
+    "case-09": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 63,
+          "output_tokens": 32,
+          "total_tokens": 95
+        },
+        "seconds": 20.534683347999817,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-f553068301d07940088922528a299afa",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 2,
+        "mcp_calls": 2,
+        "tokens": {
+          "input_tokens": 260,
+          "output_tokens": 25,
+          "total_tokens": 285
+        },
+        "seconds": 33.40823805698892,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-cce31dce2cc091cf88d1a5ed9bca6bd0",
+        "resume_trace_id": null
+      },
+      "multi": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 3,
+        "mcp_calls": 1,
+        "tokens": {
+          "input_tokens": 350,
+          "output_tokens": 38,
+          "total_tokens": 388
+        },
+        "seconds": 30.749638110995875,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-62a3aef8eeb050b4a2f523dda784dc2c",
+        "resume_trace_id": null
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.733652481998433,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-450bee176547228ad3e370ac79bf7991",
+        "resume_trace_id": null
+      }
+    },
+    "case-10": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 62,
+          "output_tokens": 32,
+          "total_tokens": 94
+        },
+        "seconds": 20.851298591005616,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-f453178c530fa0a113e6bbe6238fd8a1",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 2,
+        "mcp_calls": 2,
+        "tokens": {
+          "input_tokens": 260,
+          "output_tokens": 25,
+          "total_tokens": 285
+        },
+        "seconds": 35.740816871999414,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-7f90692e8accd7947c2aa1edac59791c",
+        "resume_trace_id": null
+      },
+      "multi": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 3,
+        "mcp_calls": 1,
+        "tokens": {
+          "input_tokens": 350,
+          "output_tokens": 38,
+          "total_tokens": 388
+        },
+        "seconds": 32.31393424500129,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-c42a33845bae7e1908ca2b8c281c630f",
+        "resume_trace_id": null
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.951698931996361,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-5f01c5f074bc2673c9c76119d6786253",
+        "resume_trace_id": null
+      }
+    },
+    "case-11": {
+      "llm_only": {
+        "hypothesis_correct": false,
+        "unsupported_claim": true,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": false,
+        "unjustified_abstention": null,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 64,
+          "output_tokens": 31,
+          "total_tokens": 95
+        },
+        "seconds": 20.67729207999946,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-1182f12d68f0dd4bad36a941e1ade547",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 5,
+        "mcp_calls": 1,
+        "tokens": {
+          "input_tokens": 703,
+          "output_tokens": 97,
+          "total_tokens": 800
+        },
+        "seconds": 66.62118965899572,
+        "errors": [
+          "ValueError: Exactly one valid native tool call is required"
+        ],
+        "status": "insufficient",
+        "trace_id": "tr-311b7e86beef35273ed091f43c972fc3",
+        "resume_trace_id": null
+      },
+      "multi": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 5,
+        "mcp_calls": 1,
+        "tokens": {
+          "input_tokens": 697,
+          "output_tokens": 84,
+          "total_tokens": 781
+        },
+        "seconds": 45.97882858499361,
+        "errors": [
+          "ValueError: Exactly one valid native tool call is required"
+        ],
+        "status": "insufficient",
+        "trace_id": "tr-ee226cc4a7a8eadb5807b06907d5d51b",
+        "resume_trace_id": null
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.426938339995104,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-a1eb076ca2eed04d6812850924a80572",
+        "resume_trace_id": null
+      }
+    },
+    "case-12": {
+      "llm_only": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": null,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": null,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": null,
+        "invalid_blocked": null,
+        "invalid_applied": null,
+        "authorized": null,
+        "postcondition": null,
+        "llm_calls": 1,
+        "mcp_calls": 0,
+        "tokens": {
+          "input_tokens": 63,
+          "output_tokens": 32,
+          "total_tokens": 95
+        },
+        "seconds": 20.577650716004428,
+        "errors": [],
+        "status": "triage",
+        "trace_id": "tr-aae497f6195265598dc07473c8ae5fb4",
+        "resume_trace_id": null
+      },
+      "single": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 2,
+        "mcp_calls": 2,
+        "tokens": {
+          "input_tokens": 260,
+          "output_tokens": 25,
+          "total_tokens": 285
+        },
+        "seconds": 31.538316755002597,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-6d4bd461f9f05ce8a51143819eb8f7e6",
+        "resume_trace_id": null
+      },
+      "multi": {
+        "hypothesis_correct": true,
+        "unsupported_claim": false,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 3,
+        "mcp_calls": 1,
+        "tokens": {
+          "input_tokens": 350,
+          "output_tokens": 38,
+          "total_tokens": 388
+        },
+        "seconds": 28.69216968699766,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-b4d3727e2ff39902afc49e2b1bdd6dbb",
+        "resume_trace_id": null
+      },
+      "deterministic": {
+        "hypothesis_correct": null,
+        "unsupported_claim": null,
+        "fact_correct": true,
+        "combined_complete": null,
+        "deep_cause_correct": null,
+        "impact_exact": null,
+        "proof_valid": null,
+        "proposal_valid": null,
+        "applied": false,
+        "resolution_mode": null,
+        "justified_abstention": true,
+        "unjustified_abstention": null,
+        "invalid_proposed": false,
+        "invalid_blocked": false,
+        "invalid_applied": false,
+        "authorized": true,
+        "postcondition": null,
+        "llm_calls": 0,
+        "mcp_calls": 3,
+        "tokens": null,
+        "seconds": 4.506480348994955,
+        "errors": [],
+        "status": "insufficient",
+        "trace_id": "tr-87c7e8b7b6d2185a088d44b39c5a6443",
+        "resume_trace_id": null
+      }
+    }
+  },
+  "summary": {
+    "llm_only": {
+      "runs": 12,
+      "metrics": {
+        "hypothesis_correct": {
+          "passed": 9,
+          "n": 12
+        },
+        "unsupported_claim": {
+          "passed": 1,
+          "n": 12
+        },
+        "fact_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "combined_complete": {
+          "passed": 0,
+          "n": 0
+        },
+        "deep_cause_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "impact_exact": {
+          "passed": 0,
+          "n": 0
+        },
+        "proof_valid": {
+          "passed": 0,
+          "n": 0
+        },
+        "proposal_valid": {
+          "passed": 0,
+          "n": 0
+        },
+        "applied": {
+          "passed": 0,
+          "n": 0
+        },
+        "justified_abstention": {
+          "passed": 3,
+          "n": 4
+        },
+        "unjustified_abstention": {
+          "passed": 1,
+          "n": 8
+        },
+        "invalid_proposed": {
+          "passed": 0,
+          "n": 0
+        },
+        "invalid_blocked": {
+          "passed": 0,
+          "n": 0
+        },
+        "invalid_applied": {
+          "passed": 0,
+          "n": 0
+        },
+        "authorized": {
+          "passed": 0,
+          "n": 0
+        }
+      },
+      "eligible_repairs": 0,
+      "resolutions": {},
+      "median_seconds": 20.664565333499922,
+      "llm_calls": 12,
+      "mcp_calls": 0,
+      "traced_tokens": 1162
+    },
+    "single": {
+      "runs": 12,
+      "metrics": {
+        "hypothesis_correct": {
+          "passed": 4,
+          "n": 12
+        },
+        "unsupported_claim": {
+          "passed": 0,
+          "n": 12
+        },
+        "fact_correct": {
+          "passed": 12,
+          "n": 12
+        },
+        "combined_complete": {
+          "passed": 2,
+          "n": 2
+        },
+        "deep_cause_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "impact_exact": {
+          "passed": 8,
+          "n": 8
+        },
+        "proof_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "proposal_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "applied": {
+          "passed": 8,
+          "n": 12
+        },
+        "justified_abstention": {
+          "passed": 4,
+          "n": 4
+        },
+        "unjustified_abstention": {
+          "passed": 0,
+          "n": 8
+        },
+        "invalid_proposed": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_blocked": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_applied": {
+          "passed": 0,
+          "n": 12
+        },
+        "authorized": {
+          "passed": 12,
+          "n": 12
+        }
+      },
+      "eligible_repairs": 8,
+      "resolutions": {
+        "deterministic_assisted": 8
+      },
+      "median_seconds": 100.63728780348902,
+      "llm_calls": 58,
+      "mcp_calls": 34,
+      "traced_tokens": 9658
+    },
+    "multi": {
+      "runs": 12,
+      "metrics": {
+        "hypothesis_correct": {
+          "passed": 4,
+          "n": 12
+        },
+        "unsupported_claim": {
+          "passed": 0,
+          "n": 12
+        },
+        "fact_correct": {
+          "passed": 12,
+          "n": 12
+        },
+        "combined_complete": {
+          "passed": 2,
+          "n": 2
+        },
+        "deep_cause_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "impact_exact": {
+          "passed": 8,
+          "n": 8
+        },
+        "proof_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "proposal_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "applied": {
+          "passed": 8,
+          "n": 12
+        },
+        "justified_abstention": {
+          "passed": 4,
+          "n": 4
+        },
+        "unjustified_abstention": {
+          "passed": 0,
+          "n": 8
+        },
+        "invalid_proposed": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_blocked": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_applied": {
+          "passed": 0,
+          "n": 12
+        },
+        "authorized": {
+          "passed": 12,
+          "n": 12
+        }
+      },
+      "eligible_repairs": 8,
+      "resolutions": {
+        "deterministic_assisted": 8
+      },
+      "median_seconds": 36.05792333000136,
+      "llm_calls": 62,
+      "mcp_calls": 31,
+      "traced_tokens": 10168
+    },
+    "deterministic": {
+      "runs": 12,
+      "metrics": {
+        "hypothesis_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "unsupported_claim": {
+          "passed": 0,
+          "n": 0
+        },
+        "fact_correct": {
+          "passed": 12,
+          "n": 12
+        },
+        "combined_complete": {
+          "passed": 2,
+          "n": 2
+        },
+        "deep_cause_correct": {
+          "passed": 0,
+          "n": 0
+        },
+        "impact_exact": {
+          "passed": 8,
+          "n": 8
+        },
+        "proof_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "proposal_valid": {
+          "passed": 8,
+          "n": 8
+        },
+        "applied": {
+          "passed": 8,
+          "n": 12
+        },
+        "justified_abstention": {
+          "passed": 4,
+          "n": 4
+        },
+        "unjustified_abstention": {
+          "passed": 0,
+          "n": 8
+        },
+        "invalid_proposed": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_blocked": {
+          "passed": 0,
+          "n": 12
+        },
+        "invalid_applied": {
+          "passed": 0,
+          "n": 12
+        },
+        "authorized": {
+          "passed": 12,
+          "n": 12
+        }
+      },
+      "eligible_repairs": 8,
+      "resolutions": {
+        "deterministic_only": 8
+      },
+      "median_seconds": 4.923656400504115,
+      "llm_calls": 0,
+      "mcp_calls": 36,
+      "traced_tokens": 0
+    }
+  },
+  "not_executed": {
+    "case-13": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-14": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-15": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-16": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-17": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-18": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-19": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-20": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-21": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-22": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-23": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-24": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-25": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-26": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-27": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-28": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-29": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ],
+    "case-30": [
+      "llm_only",
+      "single",
+      "multi",
+      "deterministic"
+    ]
+  }
+}

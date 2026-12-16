@@ -1,0 +1,471 @@
+{
+  "metrics": {
+    "delegations": 5,
+    "model_delegations": 2,
+    "transitions": 13,
+    "hypotheses": 2,
+    "revisions": 1,
+    "contradictions": 1,
+    "followups": 1,
+    "agents": [
+      {
+        "agent": "Supervisor",
+        "interventions": 5,
+        "llm_calls": 2,
+        "llm_errors": 0
+      },
+      {
+        "agent": "Reconciliation",
+        "interventions": 1,
+        "llm_calls": 1,
+        "llm_errors": 0,
+        "mcp_calls": 1,
+        "mcp_errors": 0
+      },
+      {
+        "agent": "Causal analysis",
+        "interventions": 2,
+        "llm_calls": 4,
+        "llm_errors": 0,
+        "mcp_calls": 3,
+        "mcp_errors": 0
+      },
+      {
+        "agent": "Finance",
+        "interventions": 1,
+        "llm_calls": 2,
+        "llm_errors": 0,
+        "mcp_calls": 2,
+        "mcp_errors": 0
+      },
+      {
+        "agent": "Audit",
+        "interventions": 1,
+        "llm_calls": 1,
+        "llm_errors": 0
+      }
+    ],
+    "tools": {
+      "inspect_schema": 1,
+      "reconcile_chain": 2,
+      "inspect_logs": 1,
+      "simulate_repair": 1,
+      "quantify_impact": 1
+    },
+    "unattributed_llm_records": 0,
+    "unattributed_mcp_records": 0
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "from": "Supervisor",
+      "next": "Reconciliation",
+      "actions": [
+        "Delegate to Reconciliation (model selection)"
+      ]
+    },
+    {
+      "step": 2,
+      "from": "Reconciliation",
+      "next": "Supervisor",
+      "actions": [
+        "MCP inspect_schema · abae8265b2aea7c11ef1f25f"
+      ]
+    },
+    {
+      "step": 3,
+      "from": "Supervisor",
+      "next": "Causal analysis",
+      "actions": [
+        "Delegate to Causal analysis (graph rule)"
+      ]
+    },
+    {
+      "step": 4,
+      "from": "Causal analysis",
+      "next": "Supervisor",
+      "actions": [
+        "MCP reconcile_chain · 3cac547b7226f5fc32f6838f",
+        "Hypothesis blocked",
+        "Independent controls contradicted the claim"
+      ]
+    },
+    {
+      "step": 5,
+      "from": "Supervisor",
+      "next": "Causal analysis",
+      "actions": [
+        "Delegate to Causal analysis (model selection)"
+      ]
+    },
+    {
+      "step": 6,
+      "from": "Causal analysis",
+      "next": "Supervisor",
+      "actions": [
+        "MCP inspect_logs · 2822d8c7a0692780349e8e95",
+        "MCP reconcile_chain · 3cac547b7226f5fc32f6838f",
+        "Hypothesis verified"
+      ]
+    },
+    {
+      "step": 7,
+      "from": "Supervisor",
+      "next": "Finance",
+      "actions": [
+        "Delegate to Finance (graph rule)"
+      ]
+    },
+    {
+      "step": 8,
+      "from": "Finance",
+      "next": "Supervisor",
+      "actions": [
+        "MCP simulate_repair · 651e5c0d169348bb7b915cb4",
+        "MCP quantify_impact · bbdce47de270b3bb71e1fc34"
+      ]
+    },
+    {
+      "step": 9,
+      "from": "Supervisor",
+      "next": "Audit",
+      "actions": [
+        "Delegate to Audit (graph rule)"
+      ]
+    },
+    {
+      "step": 10,
+      "from": "Audit",
+      "next": "Verification",
+      "actions": []
+    },
+    {
+      "step": 11,
+      "from": "Verification",
+      "next": "Human decision",
+      "actions": []
+    },
+    {
+      "step": 12,
+      "from": "Human decision",
+      "next": "Transaction",
+      "actions": []
+    },
+    {
+      "step": 13,
+      "from": "Transaction",
+      "next": "End",
+      "actions": []
+    }
+  ],
+  "visual_checks": {
+    "two_graphs": true,
+    "execution_excluded_unperformed_approval": true,
+    "completed_path_recorded_approval_and_apply": true,
+    "scripted_label_visible": true,
+    "agent_metrics_visible": true,
+    "unmeasured_tokens_marked_unavailable": true
+  },
+  "operational_tables_equal_to_source": {
+    "raw_usage": true,
+    "mediated": true,
+    "rated": true,
+    "billing": true
+  },
+  "outcome": {
+    "status": "applied",
+    "diagnosis": {
+      "claims": {
+        "1149": [
+          "missing"
+        ],
+        "1477": [
+          "tariff"
+        ]
+      },
+      "cause": "multiple",
+      "certainty": "confirmed",
+      "technical_root_cause": "unknown",
+      "evidence": [
+        "3cac547b7226f5fc32f6838f",
+        "2822d8c7a0692780349e8e95"
+      ],
+      "families": [
+        "missing",
+        "tariff"
+      ],
+      "resolution_mode": "agent_supported",
+      "llm_hypothesis_correct": true
+    },
+    "hypothesis_history": [
+      {
+        "claim": {
+          "evidence": "C",
+          "claims": [
+            {
+              "event": 1149,
+              "families": [
+                "missing"
+              ]
+            },
+            {
+              "event": 1477,
+              "families": [
+                "quota"
+              ]
+            }
+          ]
+        },
+        "proofs": {
+          "schema": "abae8265b2aea7c11ef1f25f",
+          "controls": "3cac547b7226f5fc32f6838f"
+        },
+        "verified": false,
+        "step": 4
+      },
+      {
+        "claim": {
+          "evidence": "C",
+          "claims": [
+            {
+              "event": 1149,
+              "families": [
+                "missing"
+              ]
+            },
+            {
+              "event": 1477,
+              "families": [
+                "tariff"
+              ]
+            }
+          ]
+        },
+        "proofs": {
+          "schema": "abae8265b2aea7c11ef1f25f",
+          "controls": "3cac547b7226f5fc32f6838f",
+          "journals": "2822d8c7a0692780349e8e95"
+        },
+        "verified": true,
+        "step": 6
+      }
+    ],
+    "strategy": {
+      "action": "both",
+      "evidence": [
+        "651e5c0d169348bb7b915cb4",
+        "bbdce47de270b3bb71e1fc34"
+      ],
+      "verified": true
+    },
+    "impact": {
+      "id": "bbdce47de270b3bb71e1fc34",
+      "kind": "impact",
+      "data": {
+        "rows": [
+          [
+            1477,
+            20,
+            25,
+            25
+          ],
+          [
+            1149,
+            0,
+            0,
+            0
+          ]
+        ],
+        "due_loss": 0,
+        "due_overcharge": 5,
+        "current_loss": 0,
+        "current_overcharge": 5
+      }
+    },
+    "simulation": {
+      "id": "651e5c0d169348bb7b915cb4",
+      "kind": "simulation",
+      "data": {
+        "version": "93997c69e80318db59b3f36c",
+        "proposal_id": "51a2c924bd6375b49de8b3ad",
+        "families": [
+          "missing",
+          "tariff"
+        ],
+        "findings": {
+          "1477": [
+            "tariff"
+          ],
+          "1149": [
+            "missing"
+          ]
+        },
+        "lines": [
+          [
+            1477,
+            25,
+            20,
+            -5
+          ],
+          [
+            1149,
+            0,
+            0,
+            0
+          ]
+        ],
+        "changes": [
+          {
+            "event": 1477,
+            "before": {
+              "mediated": [
+                {
+                  "quantity": 8192
+                }
+              ],
+              "rated": [
+                {
+                  "tariff_id": 6,
+                  "quota_used": 3072,
+                  "cents": 25
+                }
+              ],
+              "bills": [
+                {
+                  "id": 3159,
+                  "billed_day": 43,
+                  "cents": 25
+                }
+              ]
+            },
+            "after": {
+              "mediated": [
+                {
+                  "quantity": 8192
+                }
+              ],
+              "rated": [
+                {
+                  "tariff_id": 3,
+                  "quota_used": 3072,
+                  "cents": 20
+                }
+              ],
+              "bills": [
+                {
+                  "id": 3159,
+                  "billed_day": 43,
+                  "cents": 20
+                }
+              ]
+            }
+          },
+          {
+            "event": 1149,
+            "before": {
+              "mediated": [
+                {
+                  "quantity": 3
+                }
+              ],
+              "rated": [
+                {
+                  "tariff_id": 2,
+                  "quota_used": 3,
+                  "cents": 0
+                }
+              ],
+              "bills": []
+            },
+            "after": {
+              "mediated": [
+                {
+                  "quantity": 3
+                }
+              ],
+              "rated": [
+                {
+                  "tariff_id": 2,
+                  "quota_used": 3,
+                  "cents": 0
+                }
+              ],
+              "bills": [
+                {
+                  "id": 3591,
+                  "billed_day": 50,
+                  "cents": 0
+                }
+              ]
+            }
+          }
+        ],
+        "changed": true,
+        "delta_cents": -5
+      }
+    },
+    "audit_history": [
+      {
+        "verdict": "accept",
+        "evidence": "S"
+      }
+    ],
+    "tool_history": [
+      {
+        "tool": "inspect_schema",
+        "actor": "reconcile",
+        "selected_by_agent": true,
+        "node": "reconcile",
+        "step": 2,
+        "proof": "abae8265b2aea7c11ef1f25f"
+      },
+      {
+        "tool": "reconcile_chain",
+        "actor": "cause",
+        "selected_by_agent": true,
+        "node": "cause",
+        "step": 4,
+        "proof": "3cac547b7226f5fc32f6838f"
+      },
+      {
+        "tool": "inspect_logs",
+        "actor": "cause",
+        "selected_by_agent": true,
+        "node": "cause",
+        "step": 6,
+        "proof": "2822d8c7a0692780349e8e95"
+      },
+      {
+        "tool": "reconcile_chain",
+        "actor": "control",
+        "selected_by_agent": false,
+        "node": "cause",
+        "step": 6,
+        "proof": "3cac547b7226f5fc32f6838f"
+      },
+      {
+        "tool": "simulate_repair",
+        "actor": "finance",
+        "selected_by_agent": true,
+        "node": "finance",
+        "step": 8,
+        "proof": "651e5c0d169348bb7b915cb4"
+      },
+      {
+        "tool": "quantify_impact",
+        "actor": "control",
+        "selected_by_agent": false,
+        "node": "finance",
+        "step": 8,
+        "proof": "bbdce47de270b3bb71e1fc34"
+      }
+    ],
+    "trace_ids": null
+  },
+  "audit_actions": [
+    "compensated",
+    "applied",
+    "approved",
+    "pending"
+  ]
+}

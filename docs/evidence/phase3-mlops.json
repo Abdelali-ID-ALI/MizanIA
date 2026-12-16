@@ -1,0 +1,293 @@
+{
+  "run_id": "b29094e4914744538fd31886cb068bc6",
+  "registry_name": "mizania-isolation-forest",
+  "registry_version": 1,
+  "identical_reloaded_scores": 54,
+  "partitions": {
+    "train": [
+      0,
+      19
+    ],
+    "calibration": [
+      21,
+      29
+    ],
+    "test": [
+      31,
+      49
+    ]
+  },
+  "matrix_rows": {
+    "train": 57,
+    "calibration": 24,
+    "test": 54
+  },
+  "comparisons": {
+    "rules": {
+      "individual": {
+        "tp": 171,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aggregate": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "incidents": {
+        "tp": 24,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      },
+      "matched": {
+        "T004": "16893d99842b9278c405d71e",
+        "T008": "2d7309352c6999b8a9e9a943",
+        "T024": "2f9cbe943e7dfba798d03a1d",
+        "T017": "3687621bdba82bfa90ed8ac6",
+        "T021": "3f30cd4f13a0e8608a4c868e",
+        "T015": "479e6c68368d6190e9917c8b",
+        "T009": "4c27829a23038b10f2390807",
+        "T018": "4d4e1b8c44955c8738fc856f",
+        "T011": "4fe98b26dc26eaca44b56a04",
+        "T001": "51a9d7e042d859803ce27578",
+        "T022": "54c152af07c8001da91305ef",
+        "T012": "5872e9d0cbec6d37d7454518",
+        "T020": "5a7a6e7461a069e3e50ea110",
+        "T023": "5c71c5d86fc93a95f6a7ec15",
+        "T016": "64a983d289fb78e0c1b1fc4f",
+        "T010": "6aa9053c584d3895fa1f73cf",
+        "T002": "853f88adb90c4d8810fa6be8",
+        "T019": "a652581150c9964fc27dd7d1",
+        "T007": "b4e2a6c868bdaba62ebab2b5",
+        "T014": "b570a3ed9e5baaacd4d66e8f",
+        "T013": "d00909844fa734d198d6bb5c",
+        "T006": "d1847dd49a256c5a494a2b76",
+        "T003": "f5184ce4f095d9ab819b5b9d",
+        "T005": "f871171dd718b2886b2addf5"
+      },
+      "alert_count": 171,
+      "incident_count": 27,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 171,
+      "signed_cents": -257
+    },
+    "mad": {
+      "individual": null,
+      "aggregate": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 11,
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138
+      },
+      "incidents": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 15,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454
+      },
+      "matched": {
+        "T007": "067e728b054066c158f79b8d",
+        "T013": "b2e92bc9443db31d71746675",
+        "T019": "ba4681dc0145e5459045bc61",
+        "T011": "ab867433ec3f0ced2916ad3a",
+        "T014": "0cd13f927663b6a5d8d9587c",
+        "T022": "5821128f193fa66c350666db",
+        "T020": "e8f90e6e7a6101dccd88f60e",
+        "T024": "e524ce34a39f394747fc9ffe",
+        "T001": "ebc3b32a04f5cb01c162fd79"
+      },
+      "alert_count": 9,
+      "incident_count": 9,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 0,
+      "signed_cents": 0
+    },
+    "iforest": {
+      "individual": null,
+      "aggregate": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 19,
+        "precision": 1.0,
+        "recall": 0.05,
+        "f1": 0.09523809523809523
+      },
+      "incidents": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 23,
+        "precision": 1.0,
+        "recall": 0.041666666666666664,
+        "f1": 0.08
+      },
+      "matched": {
+        "T007": "ae15feabb2d8cea81bc54872"
+      },
+      "alert_count": 1,
+      "incident_count": 1,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 0,
+      "signed_cents": 0
+    },
+    "hybrid": {
+      "individual": {
+        "tp": 171,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aggregate": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "incidents": {
+        "tp": 24,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      },
+      "matched": {
+        "T015": "06296a67450625e4c806efb7",
+        "T018": "17315268a5807886fbf52b69",
+        "T011": "20e8b2f2b97c264e3128676f",
+        "T006": "219ffb55f9aeecea541d4c4e",
+        "T008": "29b8bb03b17a1231f0f094af",
+        "T023": "2d1301abe3740140fa4fc348",
+        "T020": "2f253c3c2585041abd5e3e33",
+        "T019": "4fdde778f279cf7b338a3bb6",
+        "T021": "50e2efe7f69ddd36d559631f",
+        "T004": "760f557f3dd929c99a80e70a",
+        "T017": "7d7e1fd13655fcb8709a3a12",
+        "T001": "884b4b715c5cab2a6e369573",
+        "T022": "91319a2239421342ce9692ba",
+        "T009": "916c3049683b28a8c368176b",
+        "T014": "93a615222ba2e677164708e0",
+        "T007": "991bcbbe1ecb80c34b88f153",
+        "T012": "a2ff5da5bedc16a7593fa193",
+        "T003": "b7542577fa410006f892d080",
+        "T010": "c3e5e401300d84681c1a5f04",
+        "T024": "c6dfc8e5bc892eb19a4837ca",
+        "T005": "c9b668f0fce3927682589d27",
+        "T002": "d33009c017cea47a1c419f90",
+        "T016": "f62a60598556c31b33588d09",
+        "T013": "f8d611e3e3b1b485943fe721"
+      },
+      "alert_count": 172,
+      "incident_count": 27,
+      "linked_aggregate_alerts": 1,
+      "unique_financial_events": 171,
+      "signed_cents": -257
+    }
+  },
+  "added_value": {
+    "iforest_incidents_beyond_rules": [],
+    "hybrid_incidents_beyond_rules": [],
+    "hybrid_additional_fp": 0,
+    "exclusive": {
+      "rules": [],
+      "mad": [],
+      "iforest": [],
+      "hybrid": []
+    },
+    "exclusive_standalone": {
+      "rules": [
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006",
+        "T008",
+        "T009",
+        "T010",
+        "T012",
+        "T015",
+        "T016",
+        "T017",
+        "T018",
+        "T021",
+        "T023"
+      ],
+      "mad": [],
+      "iforest": []
+    }
+  },
+  "monitoring": {
+    "schema_version": "daily-plan-v1",
+    "method": "Two-sample empirical KS distance",
+    "flag_at": 0.2,
+    "features": {
+      "reject_rate": {
+        "distance": 0.046296296296296294,
+        "flag": false
+      },
+      "duplicate_rate": {
+        "distance": 0.12962962962962962,
+        "flag": false
+      },
+      "completeness": {
+        "distance": 0.2222222222222222,
+        "flag": true
+      },
+      "revenue_gap_ratio": {
+        "distance": 0.25925925925925924,
+        "flag": true
+      },
+      "usage_blocks_per_event": {
+        "distance": 0.14351851851851852,
+        "flag": false
+      },
+      "mean_bill_cents": {
+        "distance": 0.16203703703703703,
+        "flag": false
+      },
+      "mean_lag_days": {
+        "distance": 0.14814814814814814,
+        "flag": false
+      },
+      "volume_change": {
+        "distance": 0.1574074074074074,
+        "flag": false
+      }
+    },
+    "scores": {
+      "distance": 0.1574074074074074,
+      "flag": false,
+      "calibration": {
+        "n": 24,
+        "p05": 0.362724435758675,
+        "median": 0.41744898790526197,
+        "p95": 0.5880526180000558
+      },
+      "test": {
+        "n": 54,
+        "p05": 0.3678607128055999,
+        "median": 0.4138310114257926,
+        "p95": 0.6222107377470287
+      },
+      "threshold": 0.7407950623735118,
+      "calibration_alert_rate": 0.0,
+      "test_alert_rate": 0.018518518518518517
+    }
+  }
+}

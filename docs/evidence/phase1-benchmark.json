@@ -1,0 +1,233 @@
+{
+  "volumes": {
+    "subscribers": 1000,
+    "plans": 10,
+    "subscriptions": 1000,
+    "tariffs": 30,
+    "raw_usage": 50000,
+    "mediated": 49806,
+    "rated": 49806,
+    "billing": 49806,
+    "pipeline_logs": 202591
+  },
+  "families": {
+    "missing": 4,
+    "duplicate": 4,
+    "tariff": 4,
+    "quota": 4,
+    "unit": 4,
+    "late": 4
+  },
+  "affected_events": 174,
+  "added_value": {
+    "iforest_incidents_beyond_rules": [],
+    "hybrid_incidents_beyond_rules": [],
+    "hybrid_additional_fp": 7,
+    "exclusive": {
+      "rules": [],
+      "mad": [],
+      "iforest": [],
+      "hybrid": []
+    },
+    "exclusive_standalone": {
+      "rules": [
+        "T001",
+        "T002",
+        "T003",
+        "T004",
+        "T005",
+        "T006",
+        "T008",
+        "T010",
+        "T012",
+        "T016",
+        "T017",
+        "T024"
+      ],
+      "mad": [],
+      "iforest": []
+    }
+  },
+  "comparisons": {
+    "rules": {
+      "individual": {
+        "tp": 174,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aggregate": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "incidents": {
+        "tp": 24,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.6486486486486487,
+        "recall": 1.0,
+        "f1": 0.7868852459016393
+      },
+      "matched": {
+        "T012": "00b5bdad52eaa60dc61efe4a",
+        "T007": "04a38f27507a2b88cea65dce",
+        "T014": "0af6752bba215e5257f619ed",
+        "T002": "1881be56c7a01181102f8ebc",
+        "T001": "1c9c2593ab6d64ac066087ee",
+        "T018": "1fc3c7b1978200e65104a76f",
+        "T017": "3c286b35ec2f94ad2cb5fc8c",
+        "T022": "433b5c1f17c2944e6a522a5e",
+        "T021": "50a15a001eae2db39ed67664",
+        "T004": "536f913459f4b80b662ae319",
+        "T003": "5688619436f87cd8b5bf0dc6",
+        "T023": "5c79e4ae1d2fc4b0e6005244",
+        "T008": "5ce1169490326528ed2d037a",
+        "T019": "5d57b62efa8d91331b095e8b",
+        "T013": "6415f325650a4c5c1443d8ec",
+        "T011": "6ddd7b0b602dfc86e733a272",
+        "T024": "6ee4ffdf27d9b840f5e5e9de",
+        "T015": "84ce59d6def469abd74b96d2",
+        "T010": "89803502480f1905a7425d66",
+        "T005": "8e5bc1b550f7eaca026eedbb",
+        "T016": "9c2e92892f7f2ac6f5954d75",
+        "T020": "a1a2c91cbf82b0eae7b47918",
+        "T009": "cb6669594fcdeaf0c9ef49b1",
+        "T006": "f0dadc56795b3d8764a3b660"
+      },
+      "alert_count": 174,
+      "incident_count": 37,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 174,
+      "signed_cents": 621
+    },
+    "mad": {
+      "individual": null,
+      "aggregate": {
+        "tp": 15,
+        "fp": 5,
+        "fn": 15,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6
+      },
+      "incidents": {
+        "tp": 12,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454
+      },
+      "matched": {
+        "T023": "101fd1ac6cdc908ce61a9eb3",
+        "T015": "e3af02da9caecf20899497f8",
+        "T013": "29d5fb2d65f76aeb7ae6644e",
+        "T020": "98f677276dd299c9071bd1b5",
+        "T019": "3d06e3d689df071ec7e7a325",
+        "T011": "44f9edefa623de931cbf9f5a",
+        "T014": "4578e53f0fe5a51a60e9bdab",
+        "T007": "5fc43a284c1017b0381f0d2f",
+        "T009": "6d60e97c25089f8c45c99831",
+        "T021": "93963c713b8af129767f5c10",
+        "T022": "3ae2ab9b1fecd99bc217b8b6",
+        "T018": "25c3eba4bfd7007382714a1f"
+      },
+      "alert_count": 20,
+      "incident_count": 20,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 0,
+      "signed_cents": 0
+    },
+    "iforest": {
+      "individual": null,
+      "aggregate": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 27,
+        "precision": 0.3,
+        "recall": 0.1,
+        "f1": 0.15
+      },
+      "incidents": {
+        "tp": 2,
+        "fp": 8,
+        "fn": 22,
+        "precision": 0.2,
+        "recall": 0.08333333333333333,
+        "f1": 0.11764705882352941
+      },
+      "matched": {
+        "T019": "c2e0a5425c3cc7304cef8bb7",
+        "T020": "c8c642cd700e1e0422b4e541"
+      },
+      "alert_count": 10,
+      "incident_count": 10,
+      "linked_aggregate_alerts": 0,
+      "unique_financial_events": 0,
+      "signed_cents": 0
+    },
+    "hybrid": {
+      "individual": {
+        "tp": 174,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "aggregate": {
+        "tp": 30,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.8108108108108109,
+        "recall": 1.0,
+        "f1": 0.8955223880597015
+      },
+      "incidents": {
+        "tp": 24,
+        "fp": 20,
+        "fn": 0,
+        "precision": 0.5454545454545454,
+        "recall": 1.0,
+        "f1": 0.7058823529411765
+      },
+      "matched": {
+        "T019": "00fae907ff01d49ea995214d",
+        "T009": "07efdcb5d8e45865a3256b34",
+        "T013": "125f1d9c763aee761ecb18df",
+        "T018": "12f3de508710a8e22aa8ef12",
+        "T023": "190972e24520ad601362a845",
+        "T021": "25f8cc1b4cc75118023b908f",
+        "T011": "29264f9a0954b0c6c2d0d794",
+        "T006": "2dd9c9c0536d6dc438363c85",
+        "T020": "2f599848bcda9112f985b2a1",
+        "T014": "30863d736a69c1bfcccc4c8d",
+        "T022": "3a55a356516fe91b0a739674",
+        "T010": "507d4166424cef080d8d7eb7",
+        "T017": "5e008a97f63e6ec6ba8e161b",
+        "T001": "61bff17bada3c6d0733a5871",
+        "T007": "6935b6e3833a9ed7db6a387b",
+        "T012": "7aae3bceba1d9a373e267796",
+        "T002": "9d5e0da067029d5038907f02",
+        "T003": "a09b20eecea243e9e584e0cd",
+        "T005": "a3552cd98c8518347e5fd2fc",
+        "T016": "a5106c18a428c70ee84182fd",
+        "T004": "b82548f8937a160009e07e88",
+        "T024": "d017546ee9568bd21f868a08",
+        "T008": "d3ce47370b6b17e45436c8ce",
+        "T015": "f22853daf07b15bfea3c79be"
+      },
+      "alert_count": 184,
+      "incident_count": 44,
+      "linked_aggregate_alerts": 3,
+      "unique_financial_events": 174,
+      "signed_cents": 621
+    }
+  }
+}

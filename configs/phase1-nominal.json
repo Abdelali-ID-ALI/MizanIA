@@ -1,0 +1,1 @@
+{"seed": 421, "subscribers": 1000, "plans": 10, "days": 90, "events": 50000, "train_days": 45, "calibration_days": 20, "grace_days": 2, "loss_days": 7}

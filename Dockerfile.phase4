@@ -1,0 +1,9 @@
+FROM python:3.11.14-slim
+WORKDIR /app
+COPY pyproject.toml uv.lock ./
+RUN pip install --no-cache-dir uv==0.9.18 && uv sync --locked --no-install-project --python /usr/local/bin/python
+COPY gate0 ./gate0
+COPY mizania ./mizania
+COPY docs/evidence/phase1-benchmark.json docs/evidence/phase2-1-live.json ./docs/evidence/
+COPY docs/evidence/phase3-score.json docs/evidence/phase3-1-attempts.json docs/evidence/phase3-mlops.json ./docs/evidence/
+ENV PATH=/app/.venv/bin:$PATH MIZAN_APP_DATA=/data STREAMLIT_BROWSER_GATHER_USAGE_STATS=false PYTHONDONTWRITEBYTECODE=1

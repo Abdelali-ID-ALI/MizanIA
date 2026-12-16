@@ -1,0 +1,8 @@
+{
+  "summary": {
+    "elapsed_median_seconds": 115.304,
+    "runner_rss_peak_bytes": 3388403712,
+    "oom_kill": 0,
+    "decode_tokens_per_second": 5.148752352371209
+  }
+}

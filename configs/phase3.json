@@ -1,0 +1,19 @@
+{
+  "simulation": {"seed": 15031, "subscribers": 110, "plans": 3, "days": 49, "events": 3600, "train_days": 21, "calibration_days": 10, "grace_days": 2, "loss_days": 7},
+  "detector_seed": 15041,
+  "budget": {"llm": 10, "mcp": 20, "rounds": 7, "tokens": 9000, "seconds": 300},
+  "common_count": 12,
+  "scenarios": [
+    ["fault", ["missing"], 1], ["fault", ["duplicate"], 1], ["fault", ["tariff"], 1],
+    ["fault", ["quota"], 1], ["fault", ["unit"], 1], ["fault", ["late"], 2],
+    ["fault", ["missing", "tariff"], 1], ["fault", ["unit", "duplicate"], 2],
+    ["normal", [], 1], ["insufficient", [], 1], ["contradictory", [], 1], ["normal", [], 1],
+    ["fault", ["missing"], 3], ["fault", ["duplicate"], 3], ["fault", ["tariff"], 3],
+    ["fault", ["quota"], 3], ["fault", ["unit"], 3], ["fault", ["late"], 3],
+    ["fault", ["late", "quota"], 1], ["fault", ["tariff", "duplicate"], 2],
+    ["fault", ["unit", "missing"], 2], ["fault", ["quota", "duplicate", "late"], 2],
+    ["normal", [], 1], ["normal", [], 1], ["insufficient", [], 1], ["contradictory", [], 1],
+    ["fault", ["tariff", "unit"], 2], ["fault", ["missing", "quota"], 2],
+    ["fault", ["duplicate"], 2], ["fault", ["late"], 1]
+  ]
+}
